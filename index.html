@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d14" />
+  <title>FAKE PEOPLE — Social Deduction 3D</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas" aria-label="3D game view"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">FP</span><div><strong>FAKE PEOPLE</strong><small>TRUST NO ONE</small></div></div>
+      <div class="round-info"><span class="live-dot"></span><span id="round-label">ROUND 01</span><b id="timer">02:00</b></div>
+    </header>
+    <section class="hud-left panel">
+      <div class="eyebrow">YOUR OBJECTIVE</div>
+      <h1>Find the fake.</h1>
+      <p>Talk to the locals. Notice what doesn't add up. Accuse the person you don't trust.</p>
+      <div class="progress-line"><span id="clue-progress"></span></div>
+      <div class="meta-row"><span>CLUES FOUND</span><b id="clue-count">0 / 3</b></div>
+      <div class="meta-row"><span>PEOPLE QUESTIONED</span><b id="talk-count">0 / 5</b></div>
+    </section>
+    <section class="hud-right panel">
+      <div class="eyebrow">FIELD NOTES</div>
+      <div id="clue-list"><p class="empty-note">No clues yet. Start asking questions.</p></div>
+    </section>
+    <div id="interaction-hint" class="interaction-hint hidden">E &nbsp; TALK</div>
+    <div class="bottom-hud">
+      <div class="controls"><span><kbd>W A S D</kbd> MOVE</span><span><kbd>SHIFT</kbd> SPRINT</span><span><kbd>E</kbd> INTERACT</span><span><kbd>ESC</kbd> PAUSE</span></div>
+      <div class="status-pill"><span class="live-dot"></span> INVESTIGATION ACTIVE</div>
+    </div>
+    <div id="dialogue" class="dialogue panel hidden">
+      <div class="dialogue-head"><div><span class="eyebrow">CITIZEN INTERVIEW</span><h2 id="speaker-name">Unknown</h2></div><button id="close-dialogue" class="icon-button" aria-label="Close dialogue">×</button></div>
+      <p id="dialogue-text"></p>
+      <div id="dialogue-actions" class="dialogue-actions"></div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="overlay-card panel">
+        <div class="brand large"><span class="brand-mark">FP</span><div><strong>FAKE PEOPLE</strong><small>TRUST NO ONE</small></div></div>
+        <div class="eyebrow" id="overlay-kicker">A SOCIAL DEDUCTION GAME</div>
+        <h1 id="overlay-title">Everyone has<br><em>something to hide.</em></h1>
+        <p id="overlay-copy">Five people. One fake. Explore the plaza, collect three clues, and expose the impostor before time runs out.</p>
+        <button id="start-button" class="primary-button">ENTER THE PLAZA <span>→</span></button>
+        <div class="overlay-foot">WASD to move · Mouse to look · E to interact</div>
+      </div>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
