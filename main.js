@@ -1,4 +1,4 @@
-import { Game } from "./Game.js";
+import { Game } from "./Game.js?v=ipad-touch-fix-3";
 
 // Detect iPad/iPhone touch input independently of CSS pointer media queries.
 const touchDevice =
