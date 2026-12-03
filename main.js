@@ -1,4 +1,4 @@
-import { Game } from "./systems/Game.js";
+import { Game } from "./Game.js";
 
 const canvas = document.querySelector("#game-canvas");
 const game = new Game(canvas);
