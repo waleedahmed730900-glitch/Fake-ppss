@@ -38,3 +38,46 @@
   .touch-button{min-width:76px;height:58px;pointer-events:auto;touch-action:none}
   .bottom-hud{display:none!important}
 }
+
+
+/* Reliable visible controls for touch devices, including iPad Safari */
+.touch-device .touch-controls{
+  display:block!important;position:absolute!important;inset:0!important;z-index:30!important;
+  pointer-events:none!important;touch-action:none!important;
+}
+.touch-device .look-area{
+  display:block!important;position:absolute!important;right:0!important;top:18%!important;
+  width:53%!important;height:65%!important;pointer-events:auto!important;touch-action:none!important;
+}
+.touch-device .move-stick{
+  display:grid!important;position:absolute!important;left:24px!important;bottom:30px!important;
+  width:138px!important;height:138px!important;place-items:center!important;
+  border:3px solid rgba(255,255,255,.75)!important;border-radius:50%!important;
+  background:rgba(10,18,30,.72)!important;backdrop-filter:blur(8px)!important;
+  pointer-events:auto!important;touch-action:none!important;
+}
+.touch-device .stick-knob{
+  display:block!important;width:58px!important;height:58px!important;border-radius:50%!important;
+  background:rgba(255,255,255,.88)!important;border:2px solid white!important;
+  box-shadow:0 4px 18px rgba(0,0,0,.55)!important;pointer-events:none!important;
+}
+.touch-device .stick-label{
+  display:block!important;position:absolute!important;bottom:8px!important;color:white!important;
+  font:10px 'DM Mono',monospace!important;letter-spacing:1px!important;pointer-events:none!important;
+}
+.touch-device .touch-actions{
+  display:flex!important;position:absolute!important;right:24px!important;bottom:34px!important;
+  flex-direction:column!important;gap:14px!important;pointer-events:auto!important;
+}
+.touch-device .touch-button{
+  display:block!important;min-width:88px!important;height:64px!important;padding:0 12px!important;
+  border:2px solid rgba(255,255,255,.8)!important;border-radius:17px!important;
+  background:rgba(18,29,44,.94)!important;color:#fff!important;
+  font:800 12px Manrope,system-ui,sans-serif!important;letter-spacing:1px!important;
+  box-shadow:0 5px 20px rgba(0,0,0,.55)!important;touch-action:none!important;
+  pointer-events:auto!important;
+}
+.touch-device .talk-button{background:#d9423c!important;border-color:#ffc0ba!important}
+.touch-device .bottom-hud{display:none!important}
+.touch-device .dialogue{z-index:40!important}
+.touch-device .overlay{z-index:50!important}
