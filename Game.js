@@ -1,6 +1,6 @@
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
 import { World } from "./World.js";
-import { Player } from "./Player.js";
+import { Player } from "./Player.js?v=ipad-touch-fix-3";
 import { NPC } from "./NPC.js";
 import { UI } from "./UI.js";
 
