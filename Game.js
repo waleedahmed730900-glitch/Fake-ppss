@@ -43,6 +43,7 @@ export class Game {
     this.ui.onStart=()=>{if(this.ended)this.reset();this.started=true;this.running=true;this.ui.showGame();};
     this.ui.onCloseDialogue=()=>this.closeDialogue();
     this.ui.onAccuse=id=>this.accuse(id);
+    document.querySelector("#talk-button")?.addEventListener("click",()=>this.interact());
   }
   start(){this.resize();this.animate();}
   resize(){this.camera.aspect=innerWidth/innerHeight;this.camera.updateProjectionMatrix();this.renderer.setSize(innerWidth,innerHeight);}
