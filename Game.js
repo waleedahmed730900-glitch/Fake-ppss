@@ -1,7 +1,7 @@
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
-import { World } from "../world/World.js";
-import { Player } from "../entities/Player.js";
-import { NPC } from "../entities/NPC.js";
+import { World } from "./World.js";
+import { Player } from "./Player.js";
+import { NPC } from "./NPC.js";
 import { UI } from "./UI.js";
 
 const PEOPLE = [
