@@ -27,3 +27,14 @@
   .dialogue{z-index:15;bottom:14px;max-height:48%;overflow:auto;padding:16px}
   .overlay{z-index:20}
 }
+
+
+/* Force touch UI on iPad/tablet widths even when Safari reports a fine pointer */
+@media screen and (max-width: 1100px){
+  .touch-controls{display:block!important;position:absolute;inset:0;z-index:8;pointer-events:none;touch-action:none}
+  .look-area{position:absolute;right:0;top:22%;width:48%;height:58%;pointer-events:auto;touch-action:none}
+  .move-stick{display:grid!important;position:absolute;left:22px;bottom:26px;width:132px;height:132px;place-items:center;pointer-events:auto;touch-action:none}
+  .touch-actions{display:flex!important;position:absolute;right:20px;bottom:28px;flex-direction:column;gap:12px;pointer-events:auto}
+  .touch-button{min-width:76px;height:58px;pointer-events:auto;touch-action:none}
+  .bottom-hud{display:none!important}
+}
